@@ -1,0 +1,80 @@
+
+body {
+    background: linear-gradient(135deg, #c29ceb, #b182dd);
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #8d52eb;
+    outline: none;
+    box-shadow: 0 0 5px rgba(186, 133, 230, 0.3);
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #9d61e2;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #934bf1;
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
